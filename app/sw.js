@@ -1,5 +1,5 @@
 /* Offline support for the TMM app. Bump VERSION whenever app files change. */
-var VERSION = "tmm-app-v4";
+var VERSION = "tmm-app-v5";
 var SHELL = [
   "./", "./index.html", "./app.css", "./app.js", "./data.js", "./manifest.webmanifest",
   "../links.js", "../assets/styles.css", "../assets/fonts/bricolage.woff2", "../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2", "../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2", "../assets/logo-128.png", "../assets/favicon-32.png",

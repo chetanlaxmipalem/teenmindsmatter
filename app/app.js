@@ -70,7 +70,7 @@
   }
 
   function vCalm() {
-    return "<h1>Calm tools</h1><p class=\"view-intro\">Pick one. Each takes a minute or two and works offline.</p><div class=\"stack\">" +
+    return "<h1>Calm tools</h1><p class=\"view-intro\">Pick one. Each takes a minute or two and works without Wi-Fi.</p><div class=\"stack\">" +
       tile("#calm/breathe", "🫧", "Guided breathing", "Follow the circle — in, hold, out") +
       tile("#calm/ground", "🖐️", "5-4-3-2-1 grounding", "Use your senses to come back to now") +
       tile("#learn/anxiety", "📖", "Why this helps", "Anxiety & worry guide") + "</div>";
@@ -174,8 +174,8 @@
       tile(ROOT + "index.html", "🌐", "Visit our website", "About us, impact, resources") +
       (ig ? tile(ig, "📸", "Instagram @teenmindsmatter3", "Events & updates") : "") +
       tile(ROOT + "impact.html", "🌱", "Our impact", "What we’ve done so far") + "</div>" +
-      '<h2>Add TMM to your home screen</h2><div class="card"><p><strong>iPhone:</strong> tap Share <span aria-hidden="true">⬆️</span> → “Add to Home Screen.”</p><p style="margin:0"><strong>Android:</strong> tap the ⋮ menu → “Install app” or “Add to Home screen.”</p></div>' +
-      '<h2>Privacy</h2><div class="card"><p style="margin:0">No account, no sign-in, no cookies, no tracking. Your mood check-ins aren’t saved or sent anywhere. The app stores its own pages on your device so it works offline — that’s it.</p></div>';
+      '<h2>Add TMM to your home screen</h2><div class="card"><p><strong>iPhone:</strong> tap Share <span aria-hidden="true">⬆️</span> → “Add to Home Screen.”</p><p style="margin:0"><strong>Android:</strong> tap the ⋮ menu → “Install app” or “Add to Home screen.” It then opens like a normal app.</p></div>' +
+      '<h2>Privacy</h2><div class="card"><p style="margin:0">No account, no sign-in, no cookies, no tracking. Your mood check-ins aren’t saved or sent anywhere. The app saves a copy of itself on your phone so it works without Wi-Fi. That’s it.</p></div>';
   }
 
   /* ---------------- Router ---------------- */
