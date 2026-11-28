@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opening support resources | Teen Minds Matter</title>
+<meta name="description" content="Teen Minds Matter: support resources.">
+<meta name="theme-color" content="#1e1a3c">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+body.go-page { background: var(--mist); min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+.go-help { background: var(--ink); color: #fff; }
+.go-help .in { max-width: 480px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.go-help .lbl { font-weight: 700; margin-right: auto; }
+.go-help a.pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 700; text-decoration: none; }
+.go-help a.pill:hover { background: var(--marigold); }
+.go-help .quick-exit { min-height: 44px; display: inline-flex; align-items: center; }
+.go { flex: 1; width: 100%; max-width: 480px; margin: 0 auto; padding: 18px 16px 28px; }
+.go-id { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+.go-id img { width: 52px; height: 52px; border-radius: 50%; background: #fff; flex: none; }
+.go-id strong { display: block; font-family: var(--font-display); font-size: 1.15rem; letter-spacing: -0.02em; line-height: 1.2; }
+.go-id span { display: block; font-size: .92rem; color: var(--ink-soft); line-height: 1.35; }
+.go h1 { font-size: clamp(2rem, 9vw, 2.5rem); letter-spacing: -0.035em; margin: 4px 0 14px; }
+.choice { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 14px 16px; min-height: 72px; text-decoration: none; color: var(--ink); margin-bottom: 10px; }
+.choice:hover { border-color: var(--purple); color: var(--ink); }
+.choice strong { font-family: var(--font-display); font-size: 1.18rem; letter-spacing: -0.015em; line-height: 1.2; }
+.choice small { grid-column: 1; color: var(--ink-soft); font-size: .93rem; line-height: 1.35; }
+.choice .dest { grid-column: 2; grid-row: 1 / span 2; font-size: .78rem; font-weight: 700; color: var(--purple-700); background: var(--mist); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.choice.primary { background: var(--purple); border-color: var(--purple); color: #fff; }
+.choice.primary small { color: #ebe3f8; }
+.choice.primary .dest { background: rgba(255,255,255,.16); color: #fff; }
+.choice.is-pending .dest { display: none; }
+.choice .pending-note { grid-column: 1; justify-self: start; margin: 4px 0 0; }
+.go-foot { font-size: .9rem; color: var(--ink-soft); margin-top: 18px; }
+.go-foot a { font-weight: 700; }
+@media (max-width: 419px) { .go-help .lbl { display: none; } .go-help .quick-exit { margin-left: auto; } }
+@media (max-width: 359px) { .choice { gap: 2px 8px; padding-right: 10px; } .choice .dest { font-size: .72rem; padding: 3px 8px; } }
+@media (max-height: 700px) {
+  .go { padding-top: 12px; }
+  .go-id { margin-bottom: 8px; } .go-id img { width: 40px; height: 40px; }
+  .go h1 { font-size: 1.6rem; margin-bottom: 10px; }
+  .choice { min-height: 56px; padding: 10px 14px; margin-bottom: 8px; }
+  .choice small { display: none; }
+}
+.redirect { text-align: center; padding-top: 12vh; }
+.redirect .btn { margin-top: 8px; }
+</style>
+<script src="../../links.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+</head>
+<body class="go-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="go-help" role="region" aria-label="Crisis support">
+  <div class="in">
+    <span class="lbl">Need help now?</span>
+    <a class="pill" href="tel:988">Call 988</a>
+    <a class="pill" href="sms:988">Text 988</a>
+    <a href="#" class="quick-exit" data-quick-exit aria-label="Quick exit: leave this page now">Exit</a>
+  </div>
+</div>
+
+<main class="go redirect" id="main">
+  <img src="../../assets/logo-128.png" alt="Teen Minds Matter logo" width="72" height="72" style="width:72px;height:72px;border-radius:50%;margin:0 auto 14px;background:#fff">
+  <div id="going">
+    <h1>Opening support resources…</h1>
+    <p>This opens our website.</p>
+    <p><a class="btn btn-primary" id="go-link" href="../../go/">Continue</a></p>
+  </div>
+  <div id="not-yet" hidden>
+    <h1>This isn't open yet</h1>
+    <p>We're still setting up support resources. Check back soon, or follow us for updates.</p>
+    <p class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="../../go/">See all options</a><a class="btn btn-ghost" href="https://www.instagram.com/teenmindsmatter3/">Instagram</a></p>
+  </div>
+</main>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var L = window.TMM_LINKS || {}, root = "../../", u = "resources.html";
+  if (!u) { document.getElementById("going").hidden = true; document.getElementById("not-yet").hidden = false; return; }
+  if (!/^(https?:|mailto:)/i.test(u)) u = root + u;
+  document.getElementById("go-link").href = u;
+  location.replace(u);
+});
+</script>
+</body>
+</html>
