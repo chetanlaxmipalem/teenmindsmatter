@@ -1,30 +1,33 @@
 /*
-  TEEN MINDS MATTER — ONE PLACE TO UPDATE LINKS
-  ------------------------------------------------
-  Every button on the website, the app, and the QR landing page (/go/)
-  reads its link from this file. To change a link, edit it here only.
+  TEEN MINDS MATTER: ALL THE LINKS, IN ONE PLACE
 
-  Leave a value as "" (empty) and the button shows "Link coming soon"
-  instead of a broken link.
+  Every button on the website, the app, and the QR code pages gets its link
+  from this file. Change a link here and it changes everywhere.
+
+  How to add a Google Form link:
+    1. In Google Forms, click Send, then the link icon, then Copy.
+    2. Paste it between the quote marks below, like this:
+         volunteerForm: "https://forms.gle/abc123",
+    3. Keep the quote marks and the comma at the end.
+
+  Left empty ("")? The button just says "Link coming soon". Nothing breaks.
 */
 window.TMM_LINKS = {
-  // --- Google Forms (PLACEHOLDERS: paste real links from Google Forms > Send > link icon) ---
-  volunteerForm: "",   // e.g. https://forms.gle/xxxxxxxx
-  contactForm:   "",
-  feedbackForm:  "",
-  eventSignupForm: "",
-  partnerForm:   "",   // schools / businesses / clinics who want to work with TMM
+  // Google Forms: paste your links here
+  volunteerForm:   "",   // people who want to volunteer
+  eventSignupForm: "",   // signing up for an event
+  contactForm:     "",   // general questions
+  feedbackForm:    "",   // feedback after an event
+  partnerForm:     "",   // schools, businesses, or clinics that want to work with TMM
 
-  // --- Social ---
+  // Instagram
   instagram: "https://www.instagram.com/teenmindsmatter3/",
 
-  // --- Where the QR landing page (/go/) sends people ---
-  // Paths are relative to the site's root folder, so they work on any host.
-  // You can also paste a full https:// URL here if the app or site moves.
+  // Where the QR code menu sends people. Leave these as they are.
   appUrl:  "app/",
   siteUrl: "index.html",
 
-  // --- Optional ---
-  email: "",           // e.g. hello@yourdomain.org — leave blank to hide
-  donate: ""           // donation page, if you add one later
+  // Optional. Leave empty to hide.
+  email:  "",            // a TMM email address, if you want one shown
+  donate: ""             // a donation page, if you add one later
 };

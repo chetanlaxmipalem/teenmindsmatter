@@ -272,8 +272,8 @@ home = f"""
       <h2 id="about-h">Real talk about mental health, led by students</h2>
       <p class="lead">We're teens who think nobody should feel weird about asking for help.</p>
       <div class="placeholder" style="margin-top:24px">
-        <span class="tag-ph">Placeholder</span>
-        <p><strong>Our story &amp; team:</strong> add when and why TMM started, the founding team, and leadership roles. Photos only with permission.</p>
+        <span class="tag-ph">Coming soon</span>
+        <p><strong>Our story and team.</strong> How TMM started and who runs it. We're still writing this part.</p>
       </div>
     </div>
     <ul class="focus">
@@ -305,7 +305,7 @@ home = f"""
     <div class="app-panel">
       <div>
         <h2 id="app-h">A calm button for your phone</h2>
-        <p>The TMM app has guided breathing, 5-4-3-2-1 grounding, quick guides, and one-tap help lines. No account, no sign-in, and it keeps working offline once you've opened it.</p>
+        <p>The TMM app has guided breathing, 5-4-3-2-1 grounding, quick guides, and one-tap help lines. No account, no sign-in, and once you've opened it, it works even without Wi-Fi or data.</p>
         <div class="btn-row"><a class="btn btn-light" href="app/">Open the app</a><a class="btn btn-light" href="app/#calm/breathe">Try breathing now</a></div>
       </div>
       <div class="phone" aria-hidden="true">
@@ -354,7 +354,7 @@ res = page_head("Support that's free and judgment-free",
   <div class="wrap">
     <h2 id="local-h">Local support in Cabarrus County</h2>
     <div class="help-list">{"".join(help_card(h) for h in LOCAL)}</div>
-    <div class="placeholder" style="margin-top:22px"><span class="tag-ph">Placeholder</span><p><strong>More local programs:</strong> add teen support groups, clinics, or school programs TMM has confirmed and wants to recommend.</p></div>
+    <div class="placeholder" style="margin-top:22px"><span class="tag-ph">Coming soon</span><p><strong>More local programs.</strong> We're checking teen support groups, clinics, and school programs near you. We only list places we've confirmed.</p></div>
   </div>
 </section>
 <section aria-labelledby="topics-h">
@@ -396,7 +396,7 @@ gi = page_head("Be part of the conversation",
 <section class="band" aria-labelledby="events-h">
   <div class="wrap">
     <h2 id="events-h">Upcoming events</h2>
-    <div class="placeholder"><span class="tag-ph">Placeholder</span><p><strong>Add upcoming events here:</strong> name, date, time, location, and a sign-up link.</p><p>Until then, event news is posted on <a data-link="instagram" href="{IG}">Instagram @teenmindsmatter3</a>.</p></div>
+    <div class="placeholder"><span class="tag-ph">Coming soon</span><p><strong>Next events.</strong> Dates, places, and sign-ups will show up here.</p><p>Until then, event news is posted on <a data-link="instagram" href="{IG}">Instagram @teenmindsmatter3</a>.</p></div>
   </div>
 </section>
 """
@@ -418,20 +418,20 @@ imp = page_head("Small team, real conversations",
   <div class="wrap">
     <h2 id="num-h">By the numbers</h2>
     <div class="grid grid-4">
-      <div class="placeholder stat"><span class="tag-ph">Placeholder</span><div class="num">—</div><p>Events held</p></div>
-      <div class="placeholder stat"><span class="tag-ph">Placeholder</span><div class="num">—</div><p>Students reached</p></div>
-      <div class="placeholder stat"><span class="tag-ph">Placeholder</span><div class="num">—</div><p>Raised for teen wellness</p></div>
-      <div class="placeholder stat"><span class="tag-ph">Placeholder</span><div class="num">—</div><p>Schools and partners</p></div>
+      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Events held</p></div>
+      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Students reached</p></div>
+      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Raised for teen wellness</p></div>
+      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Schools and partners</p></div>
     </div>
-    <p class="fine-print">Replace each dash with a verified number and a note on where it comes from, like sign-in sheets or receipts.</p>
+    <p class="fine-print">We're counting these up from our sign-in sheets and records. We'll only post numbers we can back up.</p>
   </div>
 </section>
 <section aria-labelledby="voices-h">
   <div class="wrap">
     <h2 id="voices-h">In their words</h2>
     <div class="grid grid-2">
-      <div class="placeholder"><span class="tag-ph">Placeholder</span><p><strong>Quote:</strong> add a real quote from a participant, volunteer, or partner, with their permission and only the name they're comfortable sharing.</p></div>
-      <div class="placeholder"><span class="tag-ph">Placeholder</span><p><strong>Partners:</strong> list organizations TMM has actually worked with, with permission to name them.</p></div>
+      <div class="placeholder"><span class="tag-ph">Coming soon</span><p><strong>Stories from people we've worked with.</strong> Shared only with their permission.</p></div>
+      <div class="placeholder"><span class="tag-ph">Coming soon</span><p><strong>Groups we've teamed up with.</strong> Listed once they've said it's okay to name them.</p></div>
     </div>
   </div>
 </section>
