@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teen Minds Matter | Start here</title>
+<meta name="description" content="You scanned the Teen Minds Matter code. Open the free calm-tools app, find support, or sign up to get involved.">
+<meta name="theme-color" content="#1e1a3c">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/styles.css">
+<style>
+body.go-page { background: var(--mist); min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+.go-help { background: var(--ink); color: #fff; }
+.go-help .in { max-width: 480px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.go-help .lbl { font-weight: 700; margin-right: auto; }
+.go-help a.pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 700; text-decoration: none; }
+.go-help a.pill:hover { background: var(--marigold); }
+.go-help .quick-exit { min-height: 44px; display: inline-flex; align-items: center; }
+.go { flex: 1; width: 100%; max-width: 480px; margin: 0 auto; padding: 18px 16px 28px; }
+.go-id { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+.go-id img { width: 52px; height: 52px; border-radius: 50%; background: #fff; flex: none; }
+.go-id strong { display: block; font-family: var(--font-display); font-size: 1.15rem; letter-spacing: -0.02em; line-height: 1.2; }
+.go-id span { display: block; font-size: .92rem; color: var(--ink-soft); line-height: 1.35; }
+.go h1 { font-size: clamp(2rem, 9vw, 2.5rem); letter-spacing: -0.035em; margin: 4px 0 14px; }
+.choice { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 14px 16px; min-height: 72px; text-decoration: none; color: var(--ink); margin-bottom: 10px; }
+.choice:hover { border-color: var(--purple); color: var(--ink); }
+.choice strong { font-family: var(--font-display); font-size: 1.18rem; letter-spacing: -0.015em; line-height: 1.2; }
+.choice small { grid-column: 1; color: var(--ink-soft); font-size: .93rem; line-height: 1.35; }
+.choice .dest { grid-column: 2; grid-row: 1 / span 2; font-size: .78rem; font-weight: 700; color: var(--purple-700); background: var(--mist); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.choice.primary { background: var(--purple); border-color: var(--purple); color: #fff; }
+.choice.primary small { color: #ebe3f8; }
+.choice.primary .dest { background: rgba(255,255,255,.16); color: #fff; }
+.choice.is-pending .dest { display: none; }
+.choice .pending-note { grid-column: 1; justify-self: start; margin: 4px 0 0; }
+.go-foot { font-size: .9rem; color: var(--ink-soft); margin-top: 18px; }
+.go-foot a { font-weight: 700; }
+@media (max-width: 419px) { .go-help .lbl { display: none; } .go-help .quick-exit { margin-left: auto; } }
+@media (max-width: 359px) { .choice { gap: 2px 8px; padding-right: 10px; } .choice .dest { font-size: .72rem; padding: 3px 8px; } }
+@media (max-height: 700px) {
+  .go { padding-top: 12px; }
+  .go-id { margin-bottom: 8px; } .go-id img { width: 40px; height: 40px; }
+  .go h1 { font-size: 1.6rem; margin-bottom: 10px; }
+  .choice { min-height: 56px; padding: 10px 14px; margin-bottom: 8px; }
+  .choice small { display: none; }
+}
+.redirect { text-align: center; padding-top: 12vh; }
+.redirect .btn { margin-top: 8px; }
+</style>
+<script src="../links.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="go-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="go-help" role="region" aria-label="Crisis support">
+  <div class="in">
+    <span class="lbl">Need help now?</span>
+    <a class="pill" href="tel:988">Call 988</a>
+    <a class="pill" href="sms:988">Text 988</a>
+    <a href="#" class="quick-exit" data-quick-exit aria-label="Quick exit: leave this page now">Exit</a>
+  </div>
+</div>
+
+<main class="go" id="main">
+  <div class="go-id">
+    <img src="../assets/logo-128.png" alt="Teen Minds Matter logo" width="52" height="52">
+    <div><strong>Teen Minds Matter</strong><span>Student-led teen mental health group in Cabarrus County, NC</span></div>
+  </div>
+  <h1>What do you need?</h1>
+  <nav aria-label="Choose where to go">
+    <a class="choice primary" data-link="appUrl" href="../app/"><strong>Open the TMM app</strong><span class="dest">In your browser</span><small>Breathing, grounding, and help lines. Runs in your browser, no download or account.</small></a>
+    <a class="choice" href="../resources.html"><strong>Find support</strong><span class="dest">Our website</span><small>Free 24/7 help lines, Cabarrus County services, and quick guides.</small></a>
+    <a class="choice" data-link="volunteerForm" data-fallback="get-involved.html" href="../get-involved.html"><strong>Volunteer with TMM</strong><span class="dest" data-dest-fallback="Our website">Google Form</span><small>Help at events, make content, or bring TMM to your school.</small></a>
+    <a class="choice" data-link="eventSignupForm" data-fallback="get-involved.html" href="../get-involved.html"><strong>Sign up for an event</strong><span class="dest" data-dest-fallback="Our website">Google Form</span><small>Save your spot at an upcoming TMM event.</small></a>
+    <a class="choice" data-link="instagram" href="https://www.instagram.com/teenmindsmatter3/"><strong>Follow @teenmindsmatter3</strong><span class="dest">Instagram</span><small>Event news and honest posts.</small></a>
+    <a class="choice" data-link="siteUrl" href="../index.html"><strong>Visit our website</strong><span class="dest">Our website</span><small>Who we are, our impact, and all the ways to get involved.</small></a>
+  </nav>
+  <p class="go-foot">No account needed. Nothing on this page tracks you. If someone is in danger, call <a href="tel:911">911</a>.</p>
+</main>
+</body>
+</html>
