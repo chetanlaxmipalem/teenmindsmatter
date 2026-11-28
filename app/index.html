@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TMM App — Teen Minds Matter</title>
+<meta name="description" content="Free calm tools and support for teens: guided breathing, grounding, quick guides, and one-tap help lines. No account needed.">
+<meta name="theme-color" content="#55308a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TMM">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="app.css">
+<script src="../links.js" defer></script>
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body class="app">
+<a class="skip" href="#view">Skip to content</a>
+
+<header class="app-top">
+  <a class="brand" href="#today" aria-label="TMM app home"><img src="../assets/logo-128.png" alt="" width="36" height="36"><span>TMM</span></a>
+  <div class="app-top-actions">
+    <a class="pill" href="../index.html">Website</a>
+    <a href="#" class="quick-exit" data-quick-exit aria-label="Quick exit: leave now">Exit ✕</a>
+  </div>
+</header>
+
+<main id="view" tabindex="-1" aria-live="polite">
+  <noscript><div class="wrap" style="padding:24px"><p>The app needs JavaScript. You can still use the <a href="../resources.html">resources page</a>, or call or text <a href="tel:988">988</a>.</p></div></noscript>
+</main>
+
+<nav class="tabbar" aria-label="App sections">
+  <a href="#today" data-tab="today"><span aria-hidden="true">🏠</span>Today</a>
+  <a href="#help" data-tab="help"><span aria-hidden="true">🆘</span>Help</a>
+  <a href="#calm" data-tab="calm"><span aria-hidden="true">🫧</span>Calm</a>
+  <a href="#learn" data-tab="learn"><span aria-hidden="true">📖</span>Learn</a>
+  <a href="#connect" data-tab="connect"><span aria-hidden="true">🤝</span>Connect</a>
+</nav>
+</body>
+</html>
