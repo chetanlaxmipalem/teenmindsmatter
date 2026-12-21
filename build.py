@@ -271,9 +271,11 @@ home = f"""
     <div>
       <h2 id="about-h">Real talk about mental health, led by students</h2>
       <p class="lead">We're teens who think nobody should feel weird about asking for help.</p>
-      <div class="placeholder" style="margin-top:24px">
-        <span class="tag-ph">Coming soon</span>
-        <p><strong>Our story and team.</strong> How TMM started and who runs it. We're still writing this part.</p>
+      <div class="card" style="margin-top:24px">
+        <h3>Why we started</h3>
+        <p>Three Cox Mill High School students began Teen Minds Matter after learning about mental-health concerns among young people in Cabarrus County. We wanted to make conversations easier, reduce stigma, and connect peers with reliable support.</p>
+        <p>We organize community fundraisers and awareness events, share educational posts, and maintain a website and free app to make helpful resources easier to find.</p>
+        <a href="impact.html">See what our team has done</a>
       </div>
     </div>
     <ul class="focus">
@@ -403,49 +405,63 @@ gi = page_head("Be part of the conversation",
 page("get-involved.html", "Get involved | Teen Minds Matter", "Volunteer, sign up for events, contact us, share feedback, or partner with Teen Minds Matter.", "get-involved.html", gi)
 
 # ---------------- Impact ----------------
-imp = page_head("Small team, real conversations",
-                "What Teen Minds Matter has done so far. We only share numbers we can back up.") + """
+imp = page_head("Small team, real impact",
+                "We're students turning concern about teen mental health into community action, accessible information, and conversations that reduce stigma.") + """
 <section aria-labelledby="hl-h">
   <div class="wrap">
-    <h2 id="hl-h" class="sr-only">Highlights</h2>
+    <div class="sec-head"><h2 id="hl-h">From a local idea to community action</h2><p>We focus on making support easier to find and giving young people more opportunities to talk about mental health.</p></div>
     <div class="wins">
       <div class="win"><div class="big">1st of 10 teams</div><div><h3>NC State Champion, SkillsUSA Community Service Project</h3><p>Our teen mental health community service project placed first at the North Carolina state level.</p></div></div>
-      <div class="win"><div class="big">Volleyball tournament</div><div><h3>Fundraiser for the Dilworth Center</h3><p>A community volleyball tournament raising support for the Dilworth Center.</p></div></div>
+      <div class="win"><div class="big">Community tournaments</div><div><h3>Fundraising and awareness</h3><p>We organized tournaments to introduce Teen Minds Matter to the community, create opportunities for conversations about mental health, and raise funds for nonprofit organizations. One volleyball fundraiser supported the Dilworth Center.</p></div></div>
+      <div class="win"><div class="big">National participation</div><div><h3>Sharing student perspectives</h3><p>Our team represented Teen Minds Matter through SkillsUSA's national competition. Conversations with students from other states gave us perspectives on challenges young people face and ideas to bring back to our community.</p></div></div>
     </div>
   </div>
 </section>
 <section class="band" aria-labelledby="num-h">
   <div class="wrap">
-    <h2 id="num-h">By the numbers</h2>
-    <div class="grid grid-4">
-      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Events held</p></div>
-      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Students reached</p></div>
-      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Raised for teen wellness</p></div>
-      <div class="placeholder stat"><span class="tag-ph">Coming soon</span><div class="num">—</div><p>Schools and partners</p></div>
-    </div>
-    <p class="fine-print">We're counting these up from our sign-in sheets and records. We'll only post numbers we can back up.</p>
-  </div>
-</section>
-<section aria-labelledby="voices-h">
-  <div class="wrap">
-    <h2 id="voices-h">In their words</h2>
+    <div class="sec-head"><h2 id="num-h">How we measure our impact</h2><p>Participation and fundraising help us understand our reach. They do not measure changes in mental health or prove that a particular intervention works.</p></div>
+    <!-- TEAM_METRICS -->
     <div class="grid grid-2">
-      <div class="placeholder"><span class="tag-ph">Coming soon</span><p><strong>Stories from people we've worked with.</strong> Shared only with their permission.</p></div>
-      <div class="placeholder"><span class="tag-ph">Coming soon</span><p><strong>Groups we've teamed up with.</strong> Listed once they've said it's okay to name them.</p></div>
+      <article class="card stat"><h3>People reached</h3><p>We track participation in awareness events and activities. Repeat attendance should not be counted as additional unique people.</p></article>
+      <article class="card stat"><h3>Funds raised</h3><p>We track proceeds from fundraisers and document funds distributed to nonprofit beneficiaries. Amounts raised and amounts distributed are distinct.</p></article>
+    </div>
+    <p class="fine-print">Our team is consolidating its event and fundraising records before publishing numerical totals. We do not publish attendees' names, personal health stories, or confidential information.</p>
+  </div>
+</section>
+<section aria-labelledby="tools-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="tools-h">Making resources easier to reach</h2><p>Our digital work extends beyond events. It gives students a way to find information and support on their own time.</p></div>
+    <div class="grid grid-2">
+      <article class="card"><h3>Website and local resources</h3><p>Our site brings together general information, support listings in our resource directory, and ways to get involved.</p><a href="resources.html">Explore resources</a></article>
+      <article class="card"><h3>Free support-tools app</h3><p>Short grounding and breathing tools, guides, and quick access to support. The app doesn't require an account, and it doesn't track users.</p><a href="app/">Open the TMM app</a></article>
+      <article class="card"><h3>Social outreach</h3><p>We share awareness posts and event updates on Instagram to help people discover Teen Minds Matter and learn about upcoming opportunities.</p><a href="https://www.instagram.com/teenmindsmatter3/" data-link="instagram">Follow our updates</a></article>
+      <article class="card"><h3>Ways to participate</h3><p>Students and community members can learn about volunteering, events, partnership opportunities, and feedback through our get-involved page and QR links.</p><a href="get-involved.html">Get involved</a></article>
     </div>
   </div>
 </section>
-<section id="next" class="band" aria-labelledby="next-h">
+<section class="band" aria-labelledby="community-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="community-h">In our community</h2><p>Learn more about the story through these public features from Cabarrus County.</p></div>
+    <div class="grid grid-2">
+      <article class="card"><h3>County interview · May 2026</h3><p>CabCoTV spoke with the three students about their fundraising, social campaigns, and award-winning community service project.</p><a href="https://www.youtube.com/watch?v=M7o66GA9fqg">Watch the Cabarrus County interview</a></article>
+      <article class="card"><h3>Behavioral health center opening</h3><p>A Teen Minds Matter co-founder shared a youth perspective at the opening of the Stephen M. Morris Behavioral Health Center. The county's report explains the center's role in expanding access to care.</p><a href="https://www.cabarruscounty.us/News/Ribbon-cut-at-Stephen-M.-Morris-Behavioral-Health-Center">Read the county's coverage</a></article>
+    </div>
+    <p class="fine-print">These links document public coverage of our work. They do not imply endorsement or formal partnerships.</p>
+  </div>
+</section>
+<section id="next" aria-labelledby="next-h">
   <div class="wrap narrow">
-    <h2 id="next-h">Coming soon</h2>
+    <h2 id="next-h">What's next</h2>
     <ul class="next-list">
-      <li><h3>Research brief on screen time</h3><p><cite>Adolescent Screen Time and Mental Health: Cabarrus County vs. National Evidence</cite>, a student-written brief we plan to publish here.</p></li>
-      <li><h3>Screen-free sleep kits</h3><p>A planned micro-campaign to encourage healthier sleep habits, and to measure whether it helps.</p></li>
+      <li><h3>Building continuity</h3><p>We are working toward a sustainable organizational structure, including nonprofit formation. This is in progress, not a claim of registered nonprofit or tax-exempt status.</p></li>
+      <li><h3>Research brief on screen time</h3><p><cite>Adolescent Screen Time and Mental Health: Cabarrus County vs. National Evidence</cite> is a student research brief we plan to publish after review.</p></li>
+      <li><h3>Screen-free sleep kits</h3><p>A planned micro-campaign to encourage healthier sleep habits. We have not yet reported results from it.</p></li>
     </ul>
+    <div class="btn-row" style="margin-top:24px"><a class="btn btn-primary" href="get-involved.html">Get involved</a><a class="btn btn-ghost" href="resources.html">Find support</a></div>
   </div>
 </section>
 """
-page("impact.html", "Our impact | Teen Minds Matter", "What Teen Minds Matter has accomplished: events, fundraising, recognition, and what's next.", "impact.html", imp)
+page("impact.html", "Our impact | Teen Minds Matter", "What Teen Minds Matter has accomplished: community events, fundraising, digital resources, recognition, and future plans.", "impact.html", imp)
 
 # ---------------- 404 ----------------
 nf = page_head("This page wandered off", "Let's get you back on track.") + """<section><div class="wrap"><div class="btn-row"><a class="btn btn-primary" href="index.html">Go home</a><a class="btn btn-ghost" href="resources.html">Find support</a></div></div></section>"""
