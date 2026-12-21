@@ -277,3 +277,11 @@ a.card:hover { border-color: var(--purple); }
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .site-footer .fine { border-top: 1px solid rgba(255,255,255,.14); margin-top: 34px; padding-top: 18px; font-size: .88rem; color: #bdb8da; }
 .form-row .pending-note { justify-self: start; margin: 6px 0 0; }
+
+/* Impact timeline */
+.timeline { list-style: none; margin: 26px 0 0; padding: 0; }
+.timeline li { display: grid; gap: 4px 32px; padding: 22px 0; border-top: 1px solid var(--line); }
+.timeline .when { margin: 0; font-weight: 700; color: var(--purple); }
+.timeline h3 { margin: 0 0 .25em; font-size: 1.3rem; }
+.timeline div p { margin: 0; color: var(--ink-soft); }
+@media (min-width: 640px) { .timeline li { grid-template-columns: 170px 1fr; } }
