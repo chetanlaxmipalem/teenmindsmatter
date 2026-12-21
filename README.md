@@ -33,7 +33,8 @@ If a link is left empty (`""`), the button says "Link coming soon" instead of br
 | `index.html` | Home page |
 | `resources.html` | Help lines and support info |
 | `get-involved.html` | Volunteer, events, and contact forms |
-| `impact.html` | What TMM has done |
+| `impact.html` | What TMM has done and approximate team-reported totals |
+| `docs/impact-reporting.md` | Private-record templates and public-reporting guidance |
 | `app/` | The TMM app (breathing, grounding, help lines) |
 | `go/` | The page people land on after scanning a QR code |
 | `links.js` | All the links (see above) |
@@ -101,7 +102,7 @@ The site shows "Coming soon" boxes where these will go:
 - Google Form links (in `links.js`)
 - TMM's story and team
 - Upcoming events
-- Real numbers: events held, students reached, money raised, partners
+- Reconciled event, attendance, fundraising and partner records (the Impact page currently shows team-reported estimates)
 - Quotes and partner names, only with permission
 - More local support programs TMM has checked
 
