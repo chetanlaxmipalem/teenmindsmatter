@@ -157,6 +157,7 @@ def footer(root=""):
           <li><a href="{root}resources.html">Resources</a></li>
           <li><a href="{root}get-involved.html">Get involved</a></li>
           <li><a href="{root}impact.html">Our impact</a></li>
+          <li><a href="{root}toolkit.html">Team toolkit</a></li>
           <li><a href="{root}app/">TMM app</a></li>
         </ul>
       </div>
@@ -405,6 +406,14 @@ gi = page_head("Be part of the conversation",
 page("get-involved.html", "Get involved | Teen Minds Matter", "Volunteer, sign up for events, contact us, share feedback, or partner with Teen Minds Matter.", "get-involved.html", gi)
 
 # ---------------- Impact ----------------
+TIMELINE = [
+    ("March 2026", "Cards and first presentations", "We donated cards to the Dilworth Center and Teen Health Connection, and presented at Harris Road Middle School."),
+    ("April 2026", "State champions", "Our project placed first in SkillsUSA Community Service at the North Carolina state conference."),
+    ("June 2026", "Nationals", "We took the project to the SkillsUSA National Conference in Atlanta."),
+    ("July 2026", "Behavioral health center ribbon-cutting", "A Teen Minds Matter co-founder was featured in county coverage of the Stephen M. Morris Behavioral Health Center opening ceremony."),
+    ("November 2026", "Growing the team", "We started recruiting students who want to open chapters at their own schools."),
+]
+timeline_html = "".join(f'<li><p class="when">{w}</p><div><h3>{t}</h3><p>{d}</p></div></li>' for w, t, d in TIMELINE)
 imp = page_head("Small team, real impact",
                 "We're students turning concern about teen mental health into community action, accessible information, and conversations that reduce stigma.") + """
 <section aria-labelledby="hl-h">
@@ -414,10 +423,19 @@ imp = page_head("Small team, real impact",
       <div class="win"><div class="big">1st of 10 teams</div><div><h3>NC State Champion, SkillsUSA Community Service Project</h3><p>Our teen mental health community service project placed first at the North Carolina state level.</p></div></div>
       <div class="win"><div class="big">Community tournaments</div><div><h3>Fundraising and awareness</h3><p>We organized tournaments to introduce Teen Minds Matter to the community, create opportunities for conversations about mental health, and raise funds for nonprofit organizations. One volleyball fundraiser supported the Dilworth Center.</p></div></div>
       <div class="win"><div class="big">National participation</div><div><h3>Sharing student perspectives</h3><p>Our team represented Teen Minds Matter through SkillsUSA's national competition. Conversations with students from other states gave us perspectives on challenges young people face and ideas to bring back to our community.</p></div></div>
+      <div class="win"><div class="big">About $930</div><div><h3>Raised for the Dilworth Center</h3><p>Our fundraising total for the Dilworth Center as of June 2026.</p></div></div>
+      <div class="win"><div class="big">75+ cards</div><div><h3>Encouraging cards for the Dilworth Center</h3><p>Students made cards for people getting support there. We also made 75 cards for Teen Health Connection.</p></div></div>
+      <div class="win"><div class="big">2 schools</div><div><h3>Mental health presentations</h3><p>We spoke with students at Harris Road Middle School and Cox Mill High School.</p></div></div>
     </div>
   </div>
 </section>
-<section class="band" aria-labelledby="num-h">
+<section class="band" aria-labelledby="tl-h">
+  <div class="wrap narrow">
+    <h2 id="tl-h">How we got here</h2>
+    <ol class="timeline">TIMELINE_HTML</ol>
+  </div>
+</section>
+<section aria-labelledby="num-h">
   <div class="wrap">
     <div class="sec-head"><h2 id="num-h">How we measure our impact</h2><p>Participation and fundraising help us understand our reach. They do not measure changes in mental health or prove that a particular intervention works.</p></div>
     <div class="grid grid-2">
@@ -460,7 +478,56 @@ imp = page_head("Small team, real impact",
   </div>
 </section>
 """
-page("impact.html", "Our impact | Teen Minds Matter", "What Teen Minds Matter has accomplished: community events, fundraising, digital resources, recognition, and future plans.", "impact.html", imp)
+page("impact.html", "Our impact | Teen Minds Matter", "What Teen Minds Matter has accomplished: community events, fundraising, digital resources, recognition, and future plans.", "impact.html", imp.replace("TIMELINE_HTML", timeline_html))
+
+
+# ---------------- Team toolkit ----------------
+def checklist(items): return "<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>"
+EVENT = [
+    ("Four weeks before", ["Pick one goal: raise awareness, raise money, or recruit members", "Get an adult sponsor and written permission for the space", "Set a budget and choose who the money goes to", "Ask that nonprofit if you can use its name"]),
+    ("Two weeks before", ["Post the event and share the sign-up form", "Give every volunteer one job", "Ask a school counselor what to do if someone needs help that day"]),
+    ("The day of", ["Count people at the door and write the number down", "Put 988 and 741741 on a sign everyone can see", "Have two people count any money, with an adult there", "Ask before taking photos; under 18 needs a parent's okay"]),
+    ("Within two days", ["Add the numbers to the impact tracker", "Save the donation receipt", "Thank volunteers and sponsors", "Write down one thing to change next time"]),
+]
+POSTS = [
+    ("Event announcement", "[Event] is happening on [date] at [place]. Come for [activity], and help support [nonprofit]. Sign up at the link in our bio."),
+    ("Check-in", "How are you, really? You don't need a perfect answer. If today is heavy, tell one person you trust, or call or text 988 any time."),
+    ("Event recap", "Thank you to the [number] people who came to [event]. Together we raised $[amount] for [nonprofit]. Next up: [what's next]."),
+    ("Join the team", "Want to make it easier to talk about mental health at your school? We're looking for students to help. No experience needed. Link in bio."),
+]
+tk = page_head("Team toolkit", "Plans and templates for Teen Minds Matter members and new chapters. Copy them, change them, make them yours.") + f"""
+<section aria-labelledby="ev-h">
+  <div class="wrap narrow">
+    <h2 id="ev-h">Plan an event</h2>
+    {"".join(f'<details class="topic"{" open" if n == 0 else ""}><summary>{t}</summary><div class="body">{checklist(i)}</div></details>' for n, (t, i) in enumerate(EVENT))}
+  </div>
+</section>
+<section class="band" aria-labelledby="po-h">
+  <div class="wrap narrow">
+    <h2 id="po-h">Post templates</h2>
+    <p class="muted">Swap out anything in [brackets].</p>
+    {"".join(f'<div class="help"><h3>{t}</h3><p>{d}</p></div>' for t, d in POSTS)}
+  </div>
+</section>
+<section aria-labelledby="tr-h">
+  <div class="wrap narrow">
+    <h2 id="tr-h">Track your impact</h2>
+    <p>Fill in one row after every event. Write how you counted, so the numbers hold up later.</p>
+    <div class="btn-row"><a class="btn btn-primary" href="assets/impact-tracker.csv" download>Download the tracker</a></div>
+    <p class="fine-print">Opens in Google Sheets or Excel. Never put names, ages, or anything someone told you about their health in it. Totals only.</p>
+    <div class="privacy-box">
+      <h2>Stay safe, stay honest</h2>
+      <ul>
+        <li>We raise awareness. We don't counsel or diagnose, and we never promise to keep a safety worry secret.</li>
+        <li>If someone might be in danger, tell a trusted adult right away and call or text <a href="tel:988">988</a>, or call <a href="tel:911">911</a>.</li>
+        <li>Never post details about how someone was hurt or died.</li>
+        <li>Only name partners, share quotes, or post faces with permission.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+"""
+page("toolkit.html", "Team toolkit | Teen Minds Matter", "Event checklists, social media templates, and an impact tracker for Teen Minds Matter members and chapters.", "toolkit.html", tk)
 
 # ---------------- 404 ----------------
 nf = page_head("This page wandered off", "Let's get you back on track.") + """<section><div class="wrap"><div class="btn-row"><a class="btn btn-primary" href="index.html">Go home</a><a class="btn btn-ghost" href="resources.html">Find support</a></div></div></section>"""

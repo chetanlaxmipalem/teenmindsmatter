@@ -35,6 +35,7 @@ If a link is left empty (`""`), the button says "Link coming soon" instead of br
 | `get-involved.html` | Volunteer, events, and contact forms |
 | `impact.html` | What TMM has done and approximate team-reported totals |
 | `docs/impact-reporting.md` | Private-record templates and public-reporting guidance |
+| `toolkit.html` | Event checklists, post templates, and the impact tracker for members |
 | `app/` | The TMM app (breathing, grounding, help lines) |
 | `go/` | The page people land on after scanning a QR code |
 | `links.js` | All the links (see above) |
@@ -123,3 +124,9 @@ The site is at `chetanlaxmipalem.github.io/teenmindsmatter`, which is free and w
 ## If TMM ever makes an App Store or Google Play app
 
 Right now the app works in any phone browser, with nothing to download. If TMM publishes a real store app later, it can be set up so the same QR links open that app on phones that have it. Search "iOS Universal Links" and "Android App Links" for how. People without the app still see the web page, so printed codes keep working.
+
+---
+
+## How this site was made
+
+Chetan Laxmipalem manages the site, app, and Instagram for TMM. The pages were built with AI help (Claude). TMM members are responsible for checking every fact, number, and help line before it goes live.
